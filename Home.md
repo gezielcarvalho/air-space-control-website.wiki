@@ -1,7 +1,3 @@
-# Institutional Portal for Air Traffic Control Unit
-
-![Air Traffic Control](https://example.com/air-traffic-control-image.jpg)
-
 ## Introduction
 
 This project is an institutional portal developed for an air traffic control unit, including a control tower and a radar approach control module. The portal provides real-time information and statistics about air traffic, flight status, radar data, and more. It is built using Laravel/PHP for the backend, SQLite for the database, and Vue.js for the frontend.

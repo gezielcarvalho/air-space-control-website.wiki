@@ -24,26 +24,16 @@ This idea was based on my experience working as an Air Traffic Controller from 1
 - **Charts and Graphs:** Chart.js
 - **UI Framework:** Bootstrap or Tailwind CSS
 
-## Project Structure
-
-- **`/backend`:** Laravel backend project.
-- **`/frontend`:** Vue.js frontend project.
-- **`/docs`:** Documentation folder.
-- **`/mock_data`:** Mock data generation scripts.
-
 ## Installation and Setup
 
 1. Clone the repository: `git clone https://github.com/your-username/air-traffic-control-portal.git`
 2. Set up the backend:
-   - Navigate to the `/backend` directory.
    - Install dependencies: `composer install`
    - Set up the `.env` file with database credentials.
    - Run migrations: `php artisan migrate`
    - Start the backend server: `php artisan serve`
 3. Set up the frontend:
-   - Navigate to the `/frontend` directory.
    - Install dependencies: `npm install`
-   - Start the development server: `npm run serve`
 4. Access the application at `http://localhost:8080` in your web browser.
 
 ## Usage

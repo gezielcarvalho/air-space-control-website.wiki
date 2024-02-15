@@ -35,7 +35,7 @@
 * Perform unit tests, integration tests, and end-to-end tests for critical features.
 * Conduct user acceptance testing to validate user requirements and functionality.
 
-Deployment:
+### Deployment:
 
 * Deploy the application to a web server for demonstration purposes.
 * Set up continuous integration and continuous deployment (CI/CD) pipelines for automated testing and deployment.

@@ -24,7 +24,7 @@ This idea was based on my experience working as an Air Traffic Controller from 1
 - **Charts and Graphs:** Chart.js
 - **UI Framework:** Bootstrap or Tailwind CSS
 
-##Development Process.
+## Development Process.
 
 The development will be divided into several iterations. The core components will be built first, followed by the inclusion of new components. Each iteration will include all six basic SDLC processes. At the end of each iteration, a functional component of the system will be completed and tested.
 ## Installation and Setup

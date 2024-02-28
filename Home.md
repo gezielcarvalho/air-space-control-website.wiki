@@ -18,7 +18,7 @@ This idea was based on my experience working as an Air Traffic Controller from 1
 ## Technologies Used
 
 - **Backend:** Laravel/PHP, SQLite
-- **Frontend:** Vue.js, Vuex
+- **Frontend:** Vue.js, Pina
 - **Authentication:** Laravel Passport
 - **Data Mocking:** Faker PHP library
 - **Charts and Graphs:** Chart.js

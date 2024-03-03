@@ -1,5 +1,5 @@
 * :ballot_box_with_check: System Vision Document
-* :black_square_button: Subsystems and Packages Breakdown
+* :ballot_box_with_check: Subsystems and Packages Breakdown
 * :ballot_box_with_check: Requirements and User Stories
 * :black_square_button: Use Cases (List)
 * :ballot_box_with_check: Domain Classes

@@ -1,4 +1,4 @@
-To organize the Air Traffic Control Portal system into subsystems and packages for better development experience, we can follow a modular approach that promotes separation of concerns, reusability, and maintainability. Here's a suggested structure:
+To organize the Air Traffic Control Portal system into subsystems and packages for better development experience, we can follow a modular approach that promotes separation of concerns, reusability, and maintainability:
 
 ### Subsystems:
 

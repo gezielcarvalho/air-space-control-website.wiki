@@ -29,7 +29,7 @@ This idea was based on my experience working as an Air Traffic Controller from 1
 The development will be divided into several iterations. The core components will be built first, followed by the inclusion of new components. Each iteration will include all six basic SDLC processes. At the end of each iteration, a functional component of the system will be completed and tested.
 ## Installation and Setup
 
-1. Clone the repository: `git clone https://github.com/your-username/air-traffic-control-portal.git`
+1. Clone the repository: `git clone https://github.com/gezielcarvalho/air-traffic-control-portal.git`
 2. Set up the backend:
    - Install dependencies: `composer install`
    - Set up the `.env` file with database credentials.

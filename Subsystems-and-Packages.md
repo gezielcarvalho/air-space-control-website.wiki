@@ -47,5 +47,3 @@ To organize the Air Traffic Control Portal system into subsystems and packages f
 - **Documentation Package**:
   - Stores system documentation, user guides, and technical specifications.
   - Provides comprehensive documentation to support development, deployment, and maintenance efforts.
-
-By organizing the system into subsystems and packages, developers can work on isolated components with clear boundaries and dependencies. This modular approach enhances code maintainability, facilitates collaboration among team members, and supports scalability and extensibility of the Air Traffic Control Portal system.

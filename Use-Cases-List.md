@@ -1,5 +1,3 @@
-Here's a comprehensive list of use cases organized into the packages and subsystems outlined previously:
-
 ### Authentication and Authorization Subsystem (Package: Authentication):
 
 1. **Login**: Allows users to authenticate by providing their username and password.

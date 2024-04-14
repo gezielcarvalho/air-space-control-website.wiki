@@ -22,7 +22,7 @@ This idea was based on my experience working as an Air Traffic Controller from 1
 - **Authentication:** Laravel Passport
 - **Data Mocking:** Faker PHP library
 - **Charts and Graphs:** Chart.js
-- **UI Framework:** Bootstrap or Tailwind CSS
+- **UI Framework:** Tailwind CSS
 
 ## Development Process.
 
@@ -45,14 +45,6 @@ The development will be divided into several iterations. The core components wil
 - Use the control tower module to manage flight information.
 - Navigate to the radar approach control module to track aircraft movements.
 - Generate reports for analysis and archival purposes.
-
-## Documentation
-
-Detailed documentation on setting up and running the project, API endpoints, authentication mechanisms, and more can be found in the `/docs` folder.
-
-## Contributing
-
-Contributions are welcome! Please fork the repository and create a pull request with your changes.
 
 ## License
 

@@ -1,52 +1,58 @@
 # Requirements
-* The system should ...
+* The system shall provide real-time information about air traffic, flight statuses, and radar data.
+* The system shall enable the generation of comprehensive reports on air traffic patterns, incidents, and operational statistics.
+* The system shall implement a secure login system with role-based access control to ensure data privacy and integrity.
+* The system shall allow users to view and update flight information for arrivals and departures.
+* The system shall track aircraft movements in the airspace and provide alerts for potential conflicts.
+* The system shall utilize charts and graphs to present real-time statistics and trends.
+* The system shall incorporate Bootstrap or Tailwind CSS for a responsive and visually appealing user interface.
 
-# Iteration 1:
+# Iteration 1
 ## User Stories
-* As a user, I want to register an account on the system.
-* As a user, I want to log in to the system.
-* As a user, I want to submit electronic documentation for a construction project.
-* As a user, I want to view the status of my submitted documentation.
+* As an air traffic controller, I want to access real-time information about air traffic, flight statuses, and radar data so that I can make informed decisions and ensure air safety.
+* As a manager, I want to generate comprehensive reports on air traffic patterns, incidents, and operational statistics so that I can evaluate performance and make strategic decisions.
 
-## Tasks:
-* Set up user authentication and authorization.
-* Implement user registration and login functionality.
-* Create a form for users to submit electronic documentation.
-* Develop a page to display the status of submitted documentation.
+## Tasks
+* Implement landing page to display essential statistics and information about the air traffic control facility.
+* Develop user authentication and authorization system with role-based access control.
+* Integrate radar monitoring module to track aircraft movements and provide alerts for potential conflicts.
 
-# Iteration 2:
-## User Stories:
-* As a user, I want to receive notifications about the status of my submitted documentation.
-* As a user, I want to view details of the pre-analysis performed on my documentation.
+# Iteration 2
+## User Stories
+* As an air traffic controller, I want to update flight information for arrivals and departures so that I can manage flight operations efficiently.
+* As a system administrator, I want to facilitate the mocking of flight data for demonstration and training purposes so that users can familiarize themselves with the system.
 
-## Tasks:
-* Implement notification system for status updates.
-* Create a page to display detailed pre-analysis results.
-* Integrate geospatial analysis library for pre-analysis.
+## Tasks
+* Implement flight management module to allow users to view and update flight information.
+* Develop data mocking functionality to facilitate the generation of simulated flight data for training purposes.
+* Enhance user interface with interactive visualization features using charts and graphs.
 
-# Iteration 3:
-## User Stories:
-* As a user, I want to track the flow of my documentation through different sectors of the aeronautical authority.
-* As a user, I want to provide additional information or clarification if required during the assessment process.
+# Iteration 3
+## User Stories
+As a manager, I want to generate custom reports on specific air traffic metrics for analysis and decision-making.
+As a system administrator, I want to enhance the authentication system with two-factor authentication for added security.
 
-##Tasks:
-* Develop a workflow management system to track documentation flow.
-* Implement functionality for users to provide additional information or clarification.
+## Tasks
+* Develop report generation functionality to allow users to customize and generate reports based on specific criteria.
+* Implement two-factor authentication for enhanced security during user login.
+* Optimize radar monitoring module for improved performance and accuracy in tracking aircraft movements.
 
-# Iteration 4:
-## User Stories:
-* As a user, I want to receive a final decision from the aeronautical authority regarding my documentation.
-* As a user, I want to view the details of the final decision.
+# Iteration 4
+## User Stories
+* As a user, I want to receive real-time alerts and notifications about critical air traffic events for immediate action.
+* As a manager, I want to integrate the system with external data sources (e.g., weather forecasts) for enhanced situational awareness.
 
-## Tasks:
-* Develop a system for emission of final decisions.
-* Create a page to display details of the final decision.
+## Tasks
+* Implement alerting system to notify users about critical air traffic events and potential conflicts.
+* Integrate external data sources (e.g., weather APIs) to provide additional context and information for air traffic management.
+* Conduct performance testing and optimization to ensure system scalability and reliability under heavy traffic loads.
 
-# Iteration 5:
-## User Stories:
-* As a user, I want to rate the service provided by the system.
-* As a user, I want to access help and support resources within the system.
+# Iteration 5
+## User Stories
+* As a user, I want to access the system via mobile devices for on-the-go monitoring and management of air traffic operations.
+* As a manager, I want to implement data encryption and auditing features to enhance data security and compliance.
 
-## Tasks:
-* Implement functionality for users to rate the service.
-* Develop help and support resources, such as FAQs and documentation.
+## Tasks
+* Develop mobile-responsive interfaces to support access to the system from smartphones and tablets.
+* Implement data encryption and auditing mechanisms to protect sensitive information and track user actions for auditing purposes.
+* Conduct user acceptance testing and gather feedback for further improvements and refinements to the system.
